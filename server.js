@@ -8,11 +8,13 @@ const {
   studentIdSchema,
   classIdSchema,
 } = require("./z.js");
+
 const { usermodel, classmodel, attendencemodel } = require("./mongoose.js");
 const secret = "qwertyu";
 const middleware = require("./middleware.js");
 
 app.use(express.json());
+
 
 app.post("/auth/signup", async (req, res) => {
   try {
